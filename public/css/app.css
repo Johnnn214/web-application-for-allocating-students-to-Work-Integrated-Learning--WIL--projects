@@ -1,0 +1,33 @@
+
+
+#inp_list {
+
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.h3{
+  font-weight:bold;
+  margin-top: 15px;
+}
+
+.image-container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.project-image {
+  width: 200px;
+  height: 200px;
+  margin: 5px; /* Add some margin between images */
+}
+
+.hover-link {
+  transition: color 0.3s; /* Add a smooth transition effect */
+}
+
+.hover-link:hover {
+  background-color: rgba(232, 232, 232, 0.988); /* Set the text color for the hover state */
+}
+
